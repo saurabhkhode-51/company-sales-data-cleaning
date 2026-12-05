@@ -47,7 +47,7 @@ ORD-1379,2026-01-20,City Electronics,North,Lucknow,Headphones Max,Audio,Rahul Ve
 ORD-1291,2026-06-30,TechNova Solutions,East,Patna,Smartphone X2,Mobile,Vikram Singh,Online,8,21246,10,17187
 ORD-1277,2026-06-06,Future Gadgets,North,Delhi,Smartphone X2,Mobile,Rahul Verma,Distributor,5,22933,0,17924
 ORD-1089,2026-01-08,TechNova Solutions,East,Kolkata,Laser Printer,Office,Vikram Singh,Retail Store,1,12082,10,8833
-ORD-1289,2026-01-20,City Electronics,South,Hyderabad,Smartwatch Fit,Wearables,Priya Nair,Distributor,-3,8835,0,5751
+ORD-1289,2026-01-20,City Electronics,South,Hyderabad,Smartwatch Fit,Wearables,Priya Nair,Distributor,3,8835,0,5751
 ORD-1383,2026-03-17,Metro Computers,West,Pune,Wireless Earbuds,Audio,Amit Sharma,Distributor,1,3048,0,1871
 ORD-1366,2026-01-14,Digital World,South,Chennai,Laser Printer,Office,Priya Nair,Retail Store,10,13062,15,9587
 ORD-1254,2026-04-28,Digital World,North,Jaipur,Headphones Max,Audio,Rahul Verma,Distributor,5,5348,15,3432
@@ -59,7 +59,7 @@ ORD-1214,2026-05-01,Prime Distributors,South,Hyderabad,Laser Printer,Office,Priy
 ORD-1038,2026-03-09,Metro Computers,South,Bengaluru,Headphones Max,Audio,Priya Nair,Retail Store,1,5322,10,3555
 ORD-1109,2026-02-02,Shree Agencies,East,Patna,Smartphone X2,Mobile,Vikram Singh,Distributor,2,21608,15,16922
 ORD-1118,2026-05-26,TechNova Solutions,East,Patna,Tablet S10,Mobile,Vikram Singh,Online,5,27142,0,21727
-ORD-1326,2026-02-28,NextGen Systems,South,Hyderabad,Laser Printer,Office,Priya Nair,Retail Store,-3,12947,10,9687
+ORD-1326,2026-02-28,NextGen Systems,South,Hyderabad,Laser Printer,Office,Priya Nair,Retail Store,3,12947,10,9687
 ORD-1171,2026-03-25,NextGen Systems,South,Hyderabad,Wireless Earbuds,Audio,Priya Nair,Retail Store,20,3138,5,1993
 ORD-1111,2026-04-13,Bright Retail,North,Jaipur,Wireless Earbuds,Audio,Rahul Verma,Retail Store,3,2973,10,1879
 ORD-1108,2026-01-16,Star Mobiles,North,Lucknow,Headphones Max,Audio,Rahul Verma,Retail Store,40,5476,0,3658
@@ -117,7 +117,7 @@ ORD-1338,2026-05-10,City Electronics,North,Jaipur,Laser Printer,Office,Rahul Ver
 ORD-1233,2026-05-07,City Electronics,North,Lucknow,Tablet S10,Mobile,Rahul Verma,Retail Store,1,26506,5,20690
 ORD-1024,2026-05-19,Prime Distributors,East,Kolkata,Headphones Max,Audio,Vikram Singh,Online,1,5344,0,3382
 ORD-1294,2026-01-17,Shree Agencies,East,Patna,Headphones Max,Audio,Vikram Singh,Retail Store,1,5729,0,3629
-ORD-1324,2026-05-02,Future Gadgets,South,Hyderabad,Monitor 27 Inch,Computing,Priya Nair,Retail Store,-2,16586,0,12788
+ORD-1324,2026-05-02,Future Gadgets,South,Hyderabad,Monitor 27 Inch,Computing,Priya Nair,Retail Store,2,16586,0,12788
 ORD-1014,2026-03-20,Om Traders,West,Ahmedabad,Laser Printer,Office,Sneha Patil,Distributor,2,11898,0,9031
 ORD-1114,2026-04-01,Krishna Enterprises,South,Chennai,Laptop Pro 14,Computing,Priya Nair,Online,1,61753,0,48458
 ORD-1382,2026-05-10,Krishna Enterprises,South,Bengaluru,Wireless Earbuds,Audio,Priya Nair,Distributor,1,3136,10,1947
@@ -204,7 +204,6 @@ ORD-1283,2026-01-12,Bright Retail,West,Ahmedabad,Tablet S10,Mobile,Amit Sharma,R
 ORD-1208,2026-03-30,Shree Agencies,West,Ahmedabad,Monitor 27 Inch,Computing,Amit Sharma,Retail Store,20,16586,15,12266
 ORD-1215,2026-05-22,Metro Computers,South,Hyderabad,Wireless Earbuds,Audio,Priya Nair,Distributor,20,3071,10,1849
 ORD-1218,2026-01-02,Shree Agencies,West,Ahmedabad,Smartphone X2,Mobile,Amit Sharma,Online,3,22978,0,18568
-ORD-1159,2026-05-06,City Electronics,South,Hyderabad,Wireless Earbuds,Audio,Priya Nair,Online,0,3148,12,1927
 ORD-1280,2026-02-12,Future Gadgets,West,Pune,Smartwatch Fit,Wearables,Sneha Patil,Online,2,8599,20,5798
 ORD-1239,2026-04-19,Bright Retail,North,Lucknow,Wireless Earbuds,Audio,Rahul Verma,Retail Store,10,2925,20,1776
 ORD-1235,2026-06-08,Prime Distributors,West,Mumbai,Laptop Pro 14,Computing,Sneha Patil,Retail Store,2,61638,10,47594
@@ -248,9 +247,8 @@ ORD-1035,2026-03-05,NextGen Systems,North,Lucknow,Monitor 27 Inch,Computing,Rahu
 ORD-1186,2026-02-05,NextGen Systems,East,Kolkata,Headphones Max,Audio,Vikram Singh,Distributor,1,5737,0,3773
 ORD-1092,2026-04-19,Digital World,North,Delhi,Smartwatch Fit,Wearables,Rahul Verma,Retail Store,8,9438,5,6154
 ORD-1011,2026-06-02,Krishna Enterprises,North,Lucknow,Monitor 27 Inch,Computing,Rahul Verma,Retail Store,40,16658,15,12573
-ORD-1384,2026-06-09,TechNova Solutions,West,Mumbai,Laser Printer,Office,Sneha Patil,Distributor,-3,12174,10,9086
+ORD-1384,2026-06-09,TechNova Solutions,West,Mumbai,Laser Printer,Office,Sneha Patil,Distributor,3,12174,10,9086
 ORD-1346,2026-03-21,Star Mobiles,West,Ahmedabad,Wireless Earbuds,Audio,Amit Sharma,Distributor,1,2917,20,1849
-ORD-1178,2026-03-18,Krishna Enterprises,North,Jaipur,Tablet S10,Mobile,Rahul Verma,Distributor,0,27205,15,21642
 ORD-1163,2026-01-19,Shree Agencies,East,Patna,Smartphone X2,Mobile,Vikram Singh,Distributor,3,21175,10,16754
 ORD-1344,2026-02-03,Shree Agencies,North,Lucknow,Laser Printer,Office,Rahul Verma,Retail Store,5,12855,10,9672
 ORD-1250,2026-02-16,City Electronics,West,Ahmedabad,Smartwatch Fit,Wearables,Amit Sharma,Distributor,2,8655,10,5646
@@ -341,7 +339,6 @@ ORD-1145,2026-04-18,Metro Computers,East,Kolkata,Wireless Earbuds,Audio,Vikram S
 ORD-1053,2026-04-08,Star Mobiles,West,Pune,Smartwatch Fit,Wearables,Sneha Patil,Retail Store,2,8740,0,5708
 ORD-1096,2026-02-03,Prime Distributors,North,Delhi,Smartwatch Fit,Wearables,Rahul Verma,Distributor,10,9222,15,5968
 ORD-1012,2026-03-17,Digital World,West,Ahmedabad,Headphones Max,Audio,Amit Sharma,Online,3,5647,5,3635
-ORD-1274,2026-01-16,Star Mobiles,East,Kolkata,Smartphone X2,Mobile,Vikram Singh,Distributor,0,20929,5,16458
 ORD-1026,2026-05-14,Future Gadgets,North,Lucknow,Smartphone X2,Mobile,Rahul Verma,Online,2,21821,10,17544
 ORD-1078,2026-03-24,Star Mobiles,East,Patna,Laptop Pro 14,Computing,Vikram Singh,Distributor,1,58724,0,45295
 ORD-1010,2026-02-05,Bright Retail,South,Chennai,Monitor 27 Inch,Computing,Priya Nair,Online,3,16271,0,12735

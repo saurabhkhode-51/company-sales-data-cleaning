@@ -7,7 +7,7 @@ A hands-on data cleaning project: a messy company sales dataset (414 orders, Jan
 | File | Rows | Description |
 |---|---|---|
 | `data/company_sales_raw.csv` | 414 | Raw data as received — duplicates, missing values, mixed date formats, prices stored as text |
-| `data/company_sales_cleaned.csv` | 400 | Cleaned data after Steps 0–5 (updated as the project progresses) |
+| `data/company_sales_cleaned.csv` | 397 | Cleaned data after Steps 0–6 (updated as the project progresses) |
 
 **Columns:** Order ID, Order Date, Customer, Region, City, Product, Category, Salesperson, Channel, Quantity, Unit Price, Discount %, Unit Cost
 
@@ -21,12 +21,12 @@ A hands-on data cleaning project: a messy company sales dataset (414 orders, Jan
 | 3 | Fill missing values (30) — Region from City, Discount % = 0, Unit Price = same product's median | ✅ Done |
 | 4 | Unify formats — dates in 3 formats → one format, 12 text prices (₹ / commas) → real numbers, Discount % verified | ✅ Done |
 | 5 | Clean text — 36 cells fixed: case/space variants in City (10), Product (10, incl. 2 wrong spellings), Salesperson (9), Customer (7 hidden trailing spaces, proved with LEN) | ✅ Done |
-| 6 | Fix wrong values — negative and zero quantities | ⏳ Upcoming |
+| 6 | Fix wrong values — 4 negative quantities fixed with ABS (−3/−3/−2/−3 → 3/3/2/3) and 3 zero-quantity rows removed with Advanced Filter (400 → 397 orders) | ✅ Done |
 | 7 | Final check — totals matched against the raw data | ⏳ Upcoming |
 
 ## Key formulas used
 
-`VLOOKUP` · `IF` (incl. nested IF) · `COUNT` / `COUNTBLANK` / `COUNTIF` · `SUBSTITUTE` · `VALUE` · `DATEVALUE` · `ISNUMBER` · `TRIM` · `PROPER` · `LEN` — always with a helper column + Paste Special (Values), and a re-count after every step to verify the fix.
+`VLOOKUP` · `IF` (incl. nested IF) · `COUNT` / `COUNTBLANK` / `COUNTIF` · `SUBSTITUTE` · `VALUE` · `DATEVALUE` · `ISNUMBER` · `TRIM` · `PROPER` · `LEN` · `ABS` · Advanced Filter — always with a helper column + Paste Special (Values), and a re-count after every step to verify the fix.
 
 ## What comes next
 
