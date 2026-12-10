@@ -1,15 +1,26 @@
-# Company Sales Data Cleaning — Excel Project
+# Company Sales Data Analysis — Excel Project
 
-A hands-on data cleaning project: a messy company sales dataset (414 orders, Jan–Jun 2026) cleaned step by step in a spreadsheet, with every fix verified by counts before moving on.
+An end-to-end Excel project: a messy company sales dataset (414 orders, Jan–Jun 2026) cleaned step by step, then analysed with formulas, PivotTables, a Target vs Actual report and a one-page dashboard — with every fix and every total verified by counts before moving on.
 
 ## Dataset
 
 | File | Rows | Description |
 |---|---|---|
 | `data/company_sales_raw.csv` | 414 | Raw data as received — duplicates, missing values, mixed date formats, prices stored as text |
-| `data/company_sales_cleaned.csv` | 397 | Cleaned data after Steps 0–6 (updated as the project progresses) |
+| `data/company_sales_cleaned.csv` | 397 | Cleaned data after Steps 0–7 |
 
 **Columns:** Order ID, Order Date, Customer, Region, City, Product, Category, Salesperson, Channel, Quantity, Unit Price, Discount %, Unit Cost
+
+## Workbook structure
+
+| Sheet | What it holds |
+|---|---|
+| `01_Raw_Data` | The raw data, untouched |
+| `02_Cleaned_Data` | The cleaned dataset (397 orders) |
+| `03_Sales_Analysis` | Revenue / Profit / Status columns, summary tables and the 7-question Answer Block |
+| `04_Pivot_Analysis` | Report sheet — Month, Region and Channel tables with a Month-wise Revenue Trend chart |
+| `05_Target_Analysis` | Target vs Actual — Variance, Achievement % and Status per month |
+| `06_Dashboard` | One-page dashboard — KPI block, Top Performers, and Month / Region charts |
 
 ## Cleaning progress
 
@@ -21,16 +32,45 @@ A hands-on data cleaning project: a messy company sales dataset (414 orders, Jan
 | 3 | Fill missing values (30) — Region from City, Discount % = 0, Unit Price = same product's median | ✅ Done |
 | 4 | Unify formats — dates in 3 formats → one format, 12 text prices (₹ / commas) → real numbers, Discount % verified | ✅ Done |
 | 5 | Clean text — 36 cells fixed: case/space variants in City (10), Product (10, incl. 2 wrong spellings), Salesperson (9), Customer (7 hidden trailing spaces, proved with LEN) | ✅ Done |
-| 6 | Fix wrong values — 4 negative quantities fixed with ABS (−3/−3/−2/−3 → 3/3/2/3) and 3 zero-quantity rows removed with Advanced Filter (400 → 397 orders) | ✅ Done |
+| 6 | Fix wrong values — 4 negative quantities fixed with ABS (−3/−3/−2/−3 → 3/3/2/3) and 3 zero-quantity rows removed (400 → 397 orders) | ✅ Done |
 | 7 | Final check — totals reconciled against the raw data (Quantity 2,729 · Unit Price ₹75,43,183 · Unit Cost ₹57,57,646 — every difference explained by a documented fix; COUNTBLANK = 0 across all 397 × 13 cells) | ✅ Done |
 
-## Key formulas used
+## Key results (Jan–Jun 2026)
 
-`VLOOKUP` · `IF` (incl. nested IF) · `COUNT` / `COUNTBLANK` / `COUNTIF` · `SUBSTITUTE` · `VALUE` · `DATEVALUE` · `ISNUMBER` · `TRIM` · `PROPER` · `LEN` · `ABS` · Advanced Filter — always with a helper column + Paste Special (Values), and a re-count after every step to verify the fix.
+| Metric | Value |
+|---|---|
+| Total Revenue | ₹5,24,39,865.20 |
+| Total Profit | ₹89,54,729.20 |
+| Total Orders | 397 |
+| Average Order Value | ₹1,32,090.34 |
+| Profit Margin | 17.1% |
+| Total Discount Given | ₹41,81,208.80 |
 
-## What comes next
+## The 7 business questions — answered
 
-After cleaning: a Sales Analysis sheet answering 7 business questions (top product by revenue, best region, best salesperson, best month, most profitable product, total discount given, best channel), then Pivot analysis and a dashboard.
+| # | Question | Answer |
+|---|---|---|
+| 1 | Highest-revenue product? | **Laptop Pro 14** — ₹2,11,80,537.66 (≈ 40% of all revenue) |
+| 2 | Best region? | **North** — ₹1,45,98,797.89 (East leads on Profit: ₹24,80,612.01) |
+| 3 | Best salesperson? | **Rahul Verma** — ₹1,45,98,797.89 |
+| 4 | Best month? | **June** — ₹1,21,33,378.57 (weakest: February — ₹58,29,154.60) |
+| 5 | Highest-profit product? | **Laptop Pro 14** — ₹34,62,411.66 |
+| 6 | Total discount given? | **₹41,81,208.80** (SUMPRODUCT) |
+| 7 | Best channel? | **Distributor** — ₹1,79,67,718.49 (Online a close second) |
+
+Only 2 of 397 orders made a loss — both carried the maximum 20% discount.
+
+## Target vs Actual
+
+Half-year target ₹5,30,00,000 vs actual ₹5,24,39,865.20 — **98.9% achieved**, short by just ₹5,60,134.80. January, March and June beat their targets; February, April and May missed.
+
+## Key formulas & tools used
+
+`SUMIF` / `SUMIFS` / `COUNTIFS` / `AVERAGEIFS` · `SUMPRODUCT` · `VLOOKUP` · `INDEX` + `MATCH` · `XLOOKUP` · `IF` / `IFERROR` · `MONTH` · `COUNTA` · `COUNT` / `COUNTBLANK` / `COUNTIF` · `SUBSTITUTE` · `VALUE` · `DATEVALUE` · `ISNUMBER` · `TRIM` · `PROPER` · `LEN` · `ABS` · PivotTables · PivotCharts · Slicers · Line & Column charts · Advanced Filter — always with a helper column + Paste Special (Values), and a re-count after every step to verify the fix.
+
+## Status
+
+✅ **Project complete** — data cleaning, sales analysis, pivot reports, target analysis and dashboard, all built and verified in a spreadsheet (GenOffice Sheets).
 
 ## Part of my learning journey
 
