@@ -83,3 +83,13 @@ Founder — **INDUVYAKAT** (Data • AI • Robots)
 
 - LinkedIn: https://www.linkedin.com/in/saurabh-khode-52bbb7401/
 - Email: saurabhkhodevai543@gmail.com
+
+## Project 2 — the same 7 questions in SQL
+
+The 7 business questions above were answered again in SQL (SQLite) on the cleaned
+397 orders, and every answer matched the Excel results exactly.
+Queries with answers: [`sql/project2_business_questions.sql`](sql/project2_business_questions.sql)
+
+SQL skills used in this phase: filtering, GROUP BY/HAVING, CASE WHEN, INNER/LEFT/multi-table
+JOINs, subqueries, CTEs, window functions (RANK, ROW_NUMBER, running total, LAG growth %),
+date functions, and data cleaning with UPDATE/TRIM/UPPER.
