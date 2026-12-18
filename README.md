@@ -93,3 +93,14 @@ Queries with answers: [`sql/project2_business_questions.sql`](sql/project2_busin
 SQL skills used in this phase: filtering, GROUP BY/HAVING, CASE WHEN, INNER/LEFT/multi-table
 JOINs, subqueries, CTEs, window functions (RANK, ROW_NUMBER, running total, LAG growth %),
 date functions, and data cleaning with UPDATE/TRIM/UPPER.
+
+## Project 3 — Power BI dashboard
+
+The same cleaned 397 orders, loaded into Power BI Desktop: Power Query cleaning
+(Applied Steps, custom Revenue column), a many-to-one relationship to a region
+managers table, and DAX measures — Total Revenue (SUMX), Total Profit,
+Average Order Value, Profit Margin % (17.08%), North Revenue (CALCULATE),
+Target Achievement % (97.11%) and June Revenue (CALCULATE + FILTER + MONTH).
+Every number matches the Excel and SQL results exactly.
+
+![Company Sales Dashboard](powerbi/company_sales_dashboard.png)
